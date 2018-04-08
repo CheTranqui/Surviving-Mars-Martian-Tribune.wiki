@@ -1,6 +1,6 @@
 # Creating Unique Story Variables
 1.  Each story variable will start with **MT**.
-2.  The story's premise will be declared in one word like: **Born**, **Sensors1**, **Rockets3**
+2.  The story's premise will be declared in one word like: **Founders**, **Sensors1**, **Rockets3**
 4.  Lastly, if there's more than one story assigned to the same situation then they should each end in a number, starting from **1**.
 
 # Newspaper Sections:
