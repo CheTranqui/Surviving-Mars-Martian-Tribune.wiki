@@ -5,9 +5,9 @@
 
 # Newspaper Sections:
 1.  Top Stories, Main Story displayed in full, headlines of Eng and Social stories also shown.
-2.  Top Story Archives
-3.  Engineering stories (broken down stuff, new wonders built, etc)
-4.  Social stories
+2.  Top Story Archives - shows 2 previously displayed stories
+3.  Engineering stories (broken down stuff, new wonders built, etc - also has archives)
+4.  Social stories  (also has archives)
 _5.  VIPs/Contributors to help track named guys_  This functionality is now a part of Neighborhood Watch and will be incorporated only if there is time/opportunity to do so.
 
 # Unique Story Variable Examples
