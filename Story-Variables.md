@@ -8,6 +8,7 @@
 2.  Top Story Archives - shows 2 previously displayed stories
 3.  Engineering stories (broken down stuff, new wonders built, etc - also has archives)
 4.  Social stories  (also has archives)
+
 ~~5.  VIPs/Contributors to help track named guys  This functionality is now a part of Neighborhood Watch and will be incorporated only if there is time/opportunity to do so.~~
 
 # Unique Story Variable Examples
