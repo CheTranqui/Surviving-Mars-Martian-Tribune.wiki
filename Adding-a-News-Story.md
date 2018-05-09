@@ -19,7 +19,8 @@ To add a new story to a relevant section of the newspaper you will need to incor
 			MTFightClub2("start")
 		end
 	end
-end```
+end
+```
 
 3.  Finding the variables is one of the harder parts.  As you can see in the example above, not only did I have to check to make sure that a renegade was present, but I also had to create another function called "MTGetRenegade".  That function then has three different options - all of which are used in this story.  "Set" is only ever called once, by this story when it is first released.  That's the one that determines who the renegade actually is.  "name" collects that colonist's name as a text string, and "colonist" collects the actual colonist table so that we can perform the subsequent TogglePin() action on it.
 
