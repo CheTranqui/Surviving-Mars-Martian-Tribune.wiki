@@ -4,7 +4,8 @@ To add a new story to a relevant section of the newspaper you will need to incor
 
 2.  When creating the function for the proper story itself, always start it with a true/false check to confirm if the story has already been sent or not.  If it isn't true then...  check for the story's prerequisites.
 
-```function MTFightClubStory()
+```
+function MTFightClubStory()
 	if MTFightClubStorySent ~= "true" then
 		if CountColonistsWithTrait("Renegade") > 0 then
 			MTGetRenegade("set")
