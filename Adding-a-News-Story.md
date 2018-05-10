@@ -40,3 +40,5 @@ end
 10.  Don't forget to save any important variables, such as the StorySent one.  Do so at the end of the script under PersistantLoad and PersistantSave.  Also, be sure to set a default value for each variable in MTLoadVar.
 
 ...and that should be it!  Good luck!
+
+p.s.  There are some variables that are available for everyone to use in any given story.  The leader's name (the chosen, colonist leader) is "MTLeader", and the sponsor is "MTSponsor".  The leader's title is "MTLeaderTitle".  It's always fun to reference these guys, to make the playthrough more memorable and unique!
