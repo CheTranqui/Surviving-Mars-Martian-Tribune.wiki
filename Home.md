@@ -1,3 +1,7 @@
 Welcome to the Surviving-Mars-Martian-Tribune wiki!
 
-Each page that may be of interest is to the right!
+In essence, this mod revolves around presenting fun stories about various events in the game and populating two lists per story section: one for stories that are filler stories which are always available to the player, and another for stories that are specifically relevant to the player's actions. We then interact with these lists, randomly pulling stories from the relevant pool first, then the other pool if there are none that are particularly relevant, and claiming that as the day's story.
+
+There are three sections to this newspaper: Top Stories, Engineering Stories, and Social Stories. Because of this, we will end up with six separate lists of stories. The total number of stories is going to determine just how often the newspaper releases new editions. Initially it's expected to run every third day, but we might push it forward to every second day if we have enough stories to keep each section well populated.
+
+The actual story claimed for each section in each edition is done at random from the relevant pool of stories. Once this is done, the story is also pushed into another list of archived stories. This means that even if the player doesn't check this particular edition, they will still have the option to read through the story at a later date by visiting the archive should they so choose.
