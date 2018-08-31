@@ -30,23 +30,23 @@ Example:
 
 **Polymer Blades Means Poly-More Power**
 
-* <MTLeader> has followed through with the promised research into more effective power generation as scientists have found a way to upgrade the blades on the standard Martian wind turbine to effectively utilize a polymer composition. The new blades have proven to be much more efficient at bringing power to the people, with up to 33% more electrical goodness.
+* &lt;MTLeader&gt; has followed through with the promised research into more effective power generation as scientists have found a way to upgrade the blades on the standard Martian wind turbine to effectively utilize a polymer composition. The new blades have proven to be much more efficient at bringing power to the people, with up to 33% more electrical goodness.
 
 ## Story Constraints:  Tech Researched = Adapted Probes
 
 **Probes Probing Deeper Than They Ever Probed Before**
 
-* Probes brought from Earth now have the added bonus of being able to see even deeper into the Martian surface, possibly revealing previously undiscovered resources. The probes, pioneered by a <Sponsor> subsidiary, have also miniaturized the design reducing both price and production time.
+* Probes brought from Earth now have the added bonus of being able to see even deeper into the Martian surface, possibly revealing previously undiscovered resources. The probes, pioneered by a &lt;Sponsor&gt; subsidiary, have also miniaturized the design reducing both price and production time.
 
 **Beauty is More Than Surface Deep**
 
-* The Deep Sea Division of Research Corp, a subsidiary of <Sponsor>, has developed a new imaging technology capable of looking down into the deeper crusts of the red planet. New probes have now been made available by <Sponsor> to our burgeoning colony that can now scan significantly deeper, and potentially reveal more, and larger, metal and water deposits.
+* The Deep Sea Division of Research Corp, a subsidiary of &lt;Sponsor&gt;, has developed a new imaging technology capable of looking down into the deeper crusts of the red planet. New probes have now been made available by &lt;Sponsor&gt; to our burgeoning colony that can now scan significantly deeper, and potentially reveal more, and larger, metal and water deposits.
 
 ## Story Constraints:  Tech Researched = Live From Mars
 
 **Martian Tribune Asked To Be Part Of New Venture**
 
-* <Sponsor> has recently launched a new TV show aimed at bringing drumming up more interest in new colonists coming to the red planet. The Martian Tribune was invited to participate in the show's news segment.  Unfortunately, most of our reporters have a face for radio. If you're interested in becoming our very first Martian News Anchor, send in your resume by week's end.
+* &lt;Sponsor&gt; has recently launched a new TV show aimed at bringing drumming up more interest in new colonists coming to the red planet. The Martian Tribune was invited to participate in the show's news segment.  Unfortunately, most of our reporters have a face for radio. If you're interested in becoming our very first Martian News Anchor, send in your resume by week's end.
 
 **Reality Show From Mars A Huge Hit**
 
@@ -60,4 +60,4 @@ Example:
 
 **Heavy Metal Rocks**
 
-* <Geologist> just released a new book regarding the local geoscape of Mars.  Of particular interest is the composition and detailed descriptions of the local metals, rare metals, polymers, and more found on and under the surface.  The new book, "Heavy Metal Rocks" has already become standard reading for our local engineers and geologists and the productivity boost is already evident.
+* &lt;Geologist&gt; just released a new book regarding the local geoscape of Mars.  Of particular interest is the composition and detailed descriptions of the local metals, rare metals, polymers, and more found on and under the surface.  The new book, "Heavy Metal Rocks" has already become standard reading for our local engineers and geologists and the productivity boost is already evident.
