@@ -1,4 +1,4 @@
-# Current Content Goals:
+# For Content:
 
 1.  Finish editing currently submitted tech stories.
 2.  Review all current stories for Free vs. Potential importance.
@@ -6,7 +6,7 @@
 4.  Consider elements of expansions/DLCs to incorporate.
 
 
-# Current Coding Goals:
+# For Coding:
 
 1.  Stuff.
 2.  More stuff.
