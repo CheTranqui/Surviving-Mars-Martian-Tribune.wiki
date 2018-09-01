@@ -8,7 +8,7 @@
 
 # For Features:
 
-1.  Stuff.
-2.  More stuff.
-3.  ¿¿??
-4.  Profit.
+1.  Implement new stories when edited.
+2.  Respond to any issues experienced.
+3.  Respond to any difficulties experienced with other mod creators for incorporation purposes.
+4.  Continue to enhance usability of the mod.
