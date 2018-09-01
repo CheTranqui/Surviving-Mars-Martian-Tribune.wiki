@@ -29,7 +29,7 @@ For a new story that is not related to or a prequel/sequel to an existing story,
 5. About tech researched: `Stories/Research/<TechId>.lua`
 6. Anything else: `Stories/General/<StoryShortName>.lua`
 
-After creating the new file, add the filename to the list of code files in both `metadata.lua` and `items.lua` (there's lots of examples in those files, just copy/paste/edit with the file in amongst the other story definition files - I've been keeping those listed alphabetically).
+After creating the new file, add the filename to the list of code files in both `metadata.lua` and `items.lua` (there's lots of examples in those files, just copy/paste/edit with the file in amongst the other story definition files - I've been keeping those listed alphabetically). Just make sure that it is listed amongst the story files (where load order no longer matters so long as they are loaded after Code/Initialization.lua), as the initialization/save-game-update and main control code _do_ matter when it comes to the file loading order.
 
 ## Creating the file content
 
