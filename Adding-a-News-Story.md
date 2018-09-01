@@ -115,24 +115,26 @@ Example replacement:
 -- Take a local copy of the original function before we modify anything. Essential!
 local originalGameInit = MOXIE.GameInit
 
--- Declare our own override of the GameInit function. This acts as a *complete replacement* to the
--- existing GameInit function for all MOXIEs.
--- Using the parameter '...' means "all parameters in a list", so we don't need to know exactly
--- how many parameters there were, etc.
+-- Declare our own override of the GameInit function. This acts as a *complete
+-- replacement* to the existing GameInit function for all MOXIEs.
+-- Using the parameter '...' means "all parameters in a list", so we don't need to
+-- know exactly how many parameters there were, etc.
 function MOXIE.GameInit(...)
-    -- Check if there *is* an original GameInit function, as not all classes define one by default.
-    -- Even if the class itself didn't define one another mod may have done so. By checking, we
-    -- maintain compatibility with the other mod (provided that they also check for the possibility
-    -- of someone defining the GameInit function - if not, they need to update their mod for
-    -- compatibility).
+    -- Check if there *is* an original GameInit function, as not all classes define
+    -- one by default. Even if the class itself didn't define one another mod may
+    -- have done so. By checking, we maintain compatibility with the other mod
+    -- (provided that they also check for the possibility of someone defining the
+    -- GameInit function - if not, they need to update their mod for compatibility).
     if originalGameInit then
-        -- Call the original function with the parameters we received. Without this, anything that
-        -- would normally occur inside the GameInit function for a MOXIE won't happen - i.e. the
-        -- game would break! *THIS* is why having the local copy first was essential.
+        -- Call the original function with the parameters we received. Without this,
+        -- anything that would normally occur inside the GameInit function for a
+        -- MOXIE won't happen - i.e. the game would break! *THIS* is why having the
+        -- local copy first was essential.
         originalGameInit(...)
     end
-    -- NOW we can safely check for whether to generate our story, as the UICity.labels.MOXIE list will
-    -- properly contain this first MOXIE that was constructed.
+    -- NOW we can safely check for whether to generate our story, as the
+    -- UICity.labels.MOXIE list will properly contain this first MOXIE that was
+    -- constructed.
     CheckStory()
 end
 ```
@@ -147,7 +149,7 @@ function MOXIE:GameInit(...)
         -- Note the addition of "self" before the parameters here. Very Important!
         originalGameInit(self, ...)
     end
-    -- pass "self" (the actual building that was constructed) into the CheckStory function.
+    -- pass "self" (the actual building that was constructed) into CheckStory.
     CheckStory(self)
 end
 ```
