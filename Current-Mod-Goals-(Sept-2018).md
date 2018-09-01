@@ -6,7 +6,7 @@
 4.  Consider elements of expansions/DLCs to incorporate.
 
 
-# For Coding:
+# For Features:
 
 1.  Stuff.
 2.  More stuff.
