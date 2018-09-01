@@ -3,18 +3,18 @@ To add a new story to the newspaper, you will need to incorporate it in the foll
 ## Defining the story trigger(s) and content.
 
 1. What is going to trigger the story? Options here include:  
-1.1. General daily story check? `OnMsg.MartianTribuneCheckStories()`  
-1.2. Tech researched? `OnMsg.TechResearched(tech_status, city, first_time)`  
-1.3. Colonist born? `OnMsg.ColonistBorn(colonist)`  
-1.4. Colonist died? `OnMsg.ColonistDied(colonist, reason)`  
-1.5. Colonist leaving Mars? `OnMsg.ColonistLeavingMars(colonist, rocket)`  
-1.6. Colonist Earthsick, Starving, Freezing, Dehydrated, Suffocating, Homeless, Unemployed, Stressed Out? `OnMsg.ColonistStatusEffect(colonist, status_effect, bApply)` - If bApply is defined, status_effect is active. If bApply is nil, status_effect just ended. Status Effect will be one of: `StatusEffect_Earthsick`, `StatusEffect_Starving`, `StatusEffect_Freezing`, `StatusEffect_Dehydrated`, `StatusEffect_Suffocating` (inside a dome), `StatusEffect_Suffocating_Outside` (outside a dome), `StatusEffect_Homeless`, `StatusEffect_Unemployed`, `StatusEffect_StressedOut`, `StatusEffect_Irradiated` (Mirror Sphere mystery).  
-1.7. Building Construction Complete? - Read below, do _not_ use OnMsg.ConstructionComplete(building) as it fires _before_ the building has been added to the UICity.labels.XXX categories, etc. You'll need to modify `<BuildingClass>.GameInit(...)` instead.  
-1.8. Building Breakdown?  
-1.8.1. OnMsg.MartianTribuneBuildingMalfunction(building) for random (usually idiot) breakages.  
-1.8.2. OnMsg.MartianTribuneUnmaintainedBuildingBroken(building) for breakages due to lack of maintenance.  
+   1. General daily story check? `OnMsg.MartianTribuneCheckStories()`  
+   2. Tech researched? `OnMsg.TechResearched(tech_status, city, first_time)`  
+   3. Colonist born? `OnMsg.ColonistBorn(colonist)`  
+   4. Colonist died? `OnMsg.ColonistDied(colonist, reason)`  
+   5. Colonist leaving Mars? `OnMsg.ColonistLeavingMars(colonist, rocket)`  
+   6. Colonist Earthsick, Starving, Freezing, Dehydrated, Suffocating, Homeless, Unemployed, Stressed Out? `OnMsg.ColonistStatusEffect(colonist, status_effect, bApply)` - If bApply is defined, status_effect is active. If bApply is nil, status_effect just ended. Status Effect will be one of: `StatusEffect_Earthsick`, `StatusEffect_Starving`, `StatusEffect_Freezing`, `StatusEffect_Dehydrated`, `StatusEffect_Suffocating` (inside a dome), `StatusEffect_Suffocating_Outside` (outside a dome), `StatusEffect_Homeless`, `StatusEffect_Unemployed`, `StatusEffect_StressedOut`, `StatusEffect_Irradiated` (Mirror Sphere mystery).  
+   7. Building Construction Complete? - Read below, do _not_ use OnMsg.ConstructionComplete(building) as it fires _before_ the building has been added to the UICity.labels.XXX categories, etc. You'll need to modify `<BuildingClass>.GameInit(...)` instead.  
+   8. Building Breakdown?  
+      1. `OnMsg.MartianTribuneBuildingMalfunction(building)` for random (e.g. idiot) breakages.  
+      2. `OnMsg.MartianTribuneUnmaintainedBuildingBroken(building)` for breakages due to lack of maintenance.  
 2. What is the story?  
-2.1. What data does it need (e.g. colonist name, building name, sponsor, leader title, leader name, etc.)  
+   1. What data does it need (e.g. colonist name, building name, sponsor, leader title, leader name, etc.)  
 
 Think also about things like "what if someone loads this into a pre-existing game for the first time"? Should the story become available? For example, a tech researched story is likely to need two triggers - one for when it was actually researched, and the general daily check. This means that if the story had conditions that were not met at the time when it was researched (e.g. needed colonists, but colonists hadn't landed yet), it will get added to the story lists later when the conditions for the story are met. It also means that if a player had done the research in their game before loading Martian Tribune for the first time, they can still get the story if they meet the conditions for it.
 
@@ -29,7 +29,7 @@ For a new story that is not related to or a prequel/sequel to an existing story,
 5. About tech researched: `Stories/Research/<TechId>.lua`
 6. Anything else: `Stories/General/<StoryShortName>.lua`
 
-After creating the new file, add the filename to the list of code files in both `metadata.lua` and `items.lua` (there's lots of examples in those files, just copy/paste/edit).
+After creating the new file, add the filename to the list of code files in both `metadata.lua` and `items.lua` (there's lots of examples in those files, just copy/paste/edit with the file in amongst the other story definition files - I've been keeping those listed alphabetically).
 
 ## Creating the file content
 
@@ -40,6 +40,7 @@ NOTE: Make sure that all functions and variables other than OnMsg or GameInit fu
     local Key1 = "StoryOption1"
     local Key2 = "StoryOption2"
     ```
+   Optionally also include Ids for items that will be reused, e.g. TechId for a researched Tech story. Having it defined in a single place means a single place needs editing if you've made a typo. ;)
 2. Create a function that checks the conditions for the story, and actually generates the story if those conditions are met.
     ```lua
     local function CheckStory()
@@ -85,6 +86,7 @@ NOTE: Make sure that all functions and variables other than OnMsg or GameInit fu
         end
     end
     ```
+   If this is a story chain, you may have multiple CheckStory functions (CheckStory1(), CheckStory2(), etc).
 3. Add the story trigger function(s) that call the local story check function:
     ```lua
     function OnMsg.MartianTribuneCheckStories()
