@@ -1,4 +1,4 @@
-To add a new story to the newspaper, you will need to incorporate it in the following ways:
+Please limit your stories to 50 or less character titles and 100 or less words (though fewer is always better).  To add a new story to the newspaper, you will need to incorporate it in the following ways:
 
 ## Defining the story trigger(s) and content.
 
