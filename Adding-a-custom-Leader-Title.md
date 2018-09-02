@@ -7,7 +7,10 @@ function OnMsg.ModsLoaded()
     -- Check whether the Martian Tribune mod (id "lf1iELO") exists/is loaded.
     if Mods["lf1iELO"] ~= nil then
         -- Replace XXXX with the translation number.
-        MartianTribuneMod.Functions.AddLeaderTitleForSponsor("Jedi", T{XXXX, "Jedi Master"})
+        MartianTribuneMod.Functions.AddLeaderTitleForSponsor(
+            "Jedi",
+            T{XXXX, "Jedi Master"}
+        )
     end
 end
 ```
