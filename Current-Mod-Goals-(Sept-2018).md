@@ -12,3 +12,4 @@
 2.  Respond to any issues experienced.
 3.  Respond to any difficulties experienced with other mod creators for incorporation purposes.
 4.  Continue to enhance usability of the mod.
+5.  Update filenames to mimic the old folder categorization.
