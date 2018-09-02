@@ -8,8 +8,8 @@ function OnMsg.ModsLoaded()
     if Mods["lf1iELO"] ~= nil then
         -- Replace XXXX with the translation number.
         MartianTribuneMod.Functions.AddLeaderTitleForSponsor(
-            "Jedi",
-            T{XXXX, "Jedi Master"}
+            "Jedi",  -- GetMissionSponsor().name
+            T{XXXX, "Jedi Master"} -- Translated LeaderTitle to use for that Sponsor.
         )
     end
 end
