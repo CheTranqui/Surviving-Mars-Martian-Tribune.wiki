@@ -20,14 +20,14 @@ Think also about things like "what if someone loads this into a pre-existing gam
 
 ## Files
 
-For a new story that is not related to or a prequel/sequel to an existing story, you'll need to add a new file in one of the `Stories/<category>` directories. These are currently separated depending on what the story is specifically about.
+For a new story that is not related to or a prequel/sequel to an existing story, you'll need to add a new file in the Code directory. These are currently named depending on what the story is specifically about.
 
-1. About a particular building: `Stories/Building/<BuildingClass>.lua`
-2. About a colonist/spoken by a colonist/a colonist's actions or state: `Stories/Colonist/<StoryShortName>.lua`
-3. About a drone: `Stories/Drones/<StoryShortName>.lua`
-4. About life support (including food): `Stories/LifeSupport/<StoryShortName>.lua`
-5. About tech researched: `Stories/Research/<TechId>.lua`
-6. Anything else: `Stories/General/<StoryShortName>.lua`
+1. About a particular building: `Stories_Building_<BuildingClass>.lua`
+2. About a colonist/spoken by a colonist/a colonist's actions or state: `Stories_Colonist_<StoryShortName>.lua`
+3. About a drone: `Stories_Drones_<StoryShortName>.lua`
+4. About life support (including food): `Stories_LifeSupport_<StoryShortName>.lua`
+5. About tech researched: `Stories_Research_<TechId>.lua`
+6. Anything else: `Stories_General_<StoryShortName>.lua`
 
 After creating the new file, add the filename to the list of code files in both `metadata.lua` and `items.lua` (there's lots of examples in those files, just copy/paste/edit with the file in amongst the other story definition files - I've been keeping those listed alphabetically). Just make sure that it is listed amongst the story files (where load order no longer matters so long as they are loaded after Code/Initialization.lua), as the initialization/save-game-update and main control code _do_ matter when it comes to the file loading order.
 
