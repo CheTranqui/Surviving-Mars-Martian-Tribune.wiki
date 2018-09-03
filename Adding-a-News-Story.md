@@ -54,8 +54,10 @@ NOTE: Make sure that all functions and variables other than OnMsg or GameInit fu
         -- Check story conditions: example for not yet generated and have at least 50 colonists
         if not Sent[Key1] and not Sent[Key2] and ColonistsHaveArrived and #UICity.labels.Colonist >= 50 then
             -- Pick which story queue this should be added to, and give the function a short name
-            -- for easy reading.
-            local AddStory = MartianTribuneMod.Functions.AddSocialFreeStory
+            -- for easy reading. If this story is to be pushed the MartianTribune repository itself,
+            -- please use the pattern "Add<type>Story" so that stats on the number of stories of each
+            -- type can be generated from the source code.
+            local AddSocialStory = MartianTribuneMod.Functions.AddSocialFreeStory
             -- For an either/or story, pick a random number 1 or 2
             local random_num = Random(1,2)
 
@@ -64,7 +66,7 @@ NOTE: Make sure that all functions and variables other than OnMsg or GameInit fu
                 -- Note: if both versions need the data, do this once before starting "if random_num == ..."
                 local LeaderName = MartianTribune.LeaderName
 
-                AddStory({
+                AddSocialStory({
                     key = Key1, -- story identifying key
                     -- Pick an unused number in Locales/English.csv for the title, and copy the English
                     -- translation into Locales/English.csv.
@@ -77,7 +79,7 @@ NOTE: Make sure that all functions and variables other than OnMsg or GameInit fu
                 local Sponsor = MartianTribune.Sponsor
                 local NumFounders = MartianTribune.Count.NumFounders
 
-                AddStory({
+                AddSocialStory({
                     key = Key2,
                     title = T{901XXXX, "Sponsor Praises Growing Colony"},
                     story = T{901XXXX, "     <Sponsor> has praised the efforts of the colony on Mars that has seen it grow from the original <NumFounders> colonists to more than 50 now.", Sponsor = Sponsor, NumFounders = NumFounders}
