@@ -46,12 +46,12 @@ These stories are general information, intended to be added to the TopFreeStory 
 
 **Title:**  The Sound Of Mars
 
-**Story:**  The 1999 Mars Polar Lander was the only rover that was sent with a microphone equipped. Due to the crash landing that December, we've been unable to gather data from it. Despite this, sound simulations have been made with the requisite 1% pressurization of the Earth standard which are surprisingly easy to pick up by the human ear, if sounding a bit quieter than expected.
+**Story:**  The 1999 Mars Polar Lander was the only rover that was sent with a microphone equipped. Due to the crash landing that December, we've been unable to gather data from it. Despite this, simulations have been made with the requisite 1% of Earth's pressurization. The recordings are surprisingly easy to pick up by the human ear, if sounding a bit quieter than expected.
 
 ***
 
 **Title:**  Martian Metals
 
-**Story:**  Ever wonder precisely what kinds of metals we're working with on a daily basis here on Mars?  Similar to their Earthling counterparts, the more common ones are iron, aluminum, titanium and chromium.  Found in trace amounts providing evidence that the rarer metals, such as cobalt, nickel, zinc, lithium, and gold, have also been discovered here.
+**Story:**  Ever wonder precisely what kinds of metals we're working with on a daily basis here on Mars?  Similar to their Earthling counterparts, the more common ones are iron, aluminum, titanium and chromium.  Rarer metals have been found in trace quantities, including cobalt, nickel, zinc, lithium, and gold, giving hope that we might locate a truly valuable vein in the near future.
 
 ***
