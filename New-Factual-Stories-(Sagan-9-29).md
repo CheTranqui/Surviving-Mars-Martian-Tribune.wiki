@@ -34,7 +34,7 @@ These stories are general information, intended to be added to the TopFreeStory 
 
 **Title:**  Dust Storms and Dome Self-Sufficiency
 
-**Story:**  <MTSponsor> has declared that our progress on the Red Planet has been a truly remarkable feat and has issued a notice for all Martian residents: "Every six to eight Earthen years a dust storm has been known to cover the entire surface of Mars for a minimum of one week and at times up to six months. With the most recent storm in 2007, the next one is imminent. Remember to make each dome fully self-sufficient to overcome this future eventuality."
+**Story:**  &lt;MTSponsor&gt; has declared that our progress on the Red Planet has been a truly remarkable feat and has issued a notice for all Martian residents: "Every six to eight Earthen years a dust storm has been known to cover the entire surface of Mars for a minimum of one week and at times up to six months. With the most recent storm in 2007, the next one is imminent. Remember to make each dome fully self-sufficient to overcome this future eventuality."
 
 ***
 
