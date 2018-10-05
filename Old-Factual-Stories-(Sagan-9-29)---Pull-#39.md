@@ -1,3 +1,4 @@
+Implemented in [Pull #39](https://github.com/CheTranqui/Surviving-Mars-Martian-Tribune/pull/39)
 These stories are general information, intended to be added to the TopFreeStory rotation.
 
 ***
