@@ -15,6 +15,7 @@ Please limit your stories to 50 or less character titles and 100 or less words (
       2. `OnMsg.MartianTribuneUnmaintainedBuildingBroken(building)` for breakages due to lack of maintenance.  
 2. What is the story?  
    1. What data does it need (e.g. colonist name, building name, sponsor, leader title, leader name, etc.)  
+3. Are there any circumstances under which the story should _not_ be published even if it had previously been added as a potential story? (e.g. a story talking about "current warmer weather" probably shouldn't be published in the middle of a Cold Wave).
 
 Think also about things like "what if someone loads this into a pre-existing game for the first time"? Should the story become available? For example, a tech researched story is likely to need two triggers - one for when it was actually researched, and the general daily check. This means that if the story had conditions that were not met at the time when it was researched (e.g. needed colonists, but colonists hadn't landed yet), it will get added to the story lists later when the conditions for the story are met. It also means that if a player had done the research in their game before loading Martian Tribune for the first time, they can still get the story if they meet the conditions for it.
 
