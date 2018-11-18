@@ -15,7 +15,7 @@ The `title` and `story` fields should be translatable strings, and you need to p
 * `canPublish`: A function to be called at the time of attempting to publish the story that can be used to prohibit publication. If not present, a story is considered able to be published at any time after the initial story trigger has occurred.
 
 ### story.canPublish()
-If a story speaks about something like "current warm weather", publishing it in the middle of a Cold Wave would be inappropriate. Due to the way that stories get added to a list of "potentials" and then selected at random from those lists, it is possible to have a story added to the lists of potential stories and then _later_ to have the game circumstances to have changed in a way that causes a temporary "don't publish now" condition. When a story is selected for publishing, the `canPublish()` function is used to indicate that a different story should be selected instead.
+If a story speaks about something like "current warm weather", publishing it in the middle of a Cold Wave would be inappropriate. Due to the way that stories get added to a list of "possibles" and then selected at random from those lists, it is possible to have a story added to the lists of potential stories and then _later_ to have the game circumstances to have changed in a way that causes a temporary "don't publish now" condition. When a story is selected for publishing, the `canPublish()` function is used to indicate that a different story should be selected instead.
 
 For example, to prohibit publishing during a Cold Wave or while the warning for a Cold Wave about to start is showing.
 ```lua
