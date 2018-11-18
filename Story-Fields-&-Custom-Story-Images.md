@@ -4,8 +4,8 @@ A story for publish in the Martian Tribune must contain the following structure:
 ```lua
 {
   key = 'AUniqueKeyString', -- no translation, not displayed to the user, primary key for the story.
-  title = T{123456789, "Story Headline"}, -- required
-  story = T{123456790, "     This is the story content. Start with 5 spaces to line up properly."} -- required
+  title = T{123456789, "Story Headline"},
+  story = T{123456790, "     This is the story content. Start with 5 spaces to line up properly."}
 }
 ```
 The `title` and `story` fields should be translatable strings, and you need to provide your own translation(s) for them.
