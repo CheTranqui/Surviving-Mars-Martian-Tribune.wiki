@@ -32,7 +32,7 @@ For example, to prohibit publishing during a Cold Wave or while the warning for 
 
 ## Setting a custom image to display for the story
 
-Any stories with custom images should set those image paths by using the `MartianTribuneMod.Functions.RegisterStoryImage(story.key, image_path)` function when the mods have finished loading. The Martian Tribune provides a custom message to listen for so that other mods can detect whether the user is using Martian Tribune.
+Any stories with custom images should set those image paths by using the `MartianTribuneMod.Functions.RegisterStoryImage(story.key, image_path)` function when the mods have finished loading. The Martian Tribune provides a custom message `MartianTribuneModLoaded` to listen for so that other mods can detect whether the user is using Martian Tribune, and therefore whether they should integrate with Martian Tribune.
 
 Example: setting the image for a story to the in-game `UI/Messages/birth.tga` image:
 ```lua
@@ -44,3 +44,14 @@ end
 ```
 
 Note that custom images are _not_ saved into the user's save game, so all potential stories that use a custom image should register that image path inside the MartianTribuneModLoaded message handler on each game start/load. This also means that if you add an image to a story at some point in the future, existing games will show that image at publication time even if the story itself had already been added to the list of possible stories in that save game.
+
+If providing a custom image from your own mod, the image should be pre-cropped to match the in-game "UI/Messages" image size/transparency mask shape. Images can be created/shown in png format, and are usually about 1/2 to 1/3 of the size of the same image in tga format.
+
+Example for a custom image:
+```lua
+function OnMsg.MartianTribuneModLoaded()
+  -- If this message is received, the user is also using Martian Tribune.
+  -- Example for a story with 'story.key = "MyBirthStory_1"'
+  MartianTribuneMod.Functions.RegisterStoryImage("MyBirthStory_1", CurrentModPath.."UI/custom-birth.png")
+end
+```
