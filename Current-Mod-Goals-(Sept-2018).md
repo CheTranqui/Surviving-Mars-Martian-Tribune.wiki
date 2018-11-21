@@ -1,15 +1,14 @@
 # For Content:
 
-1.  Finish editing currently submitted tech stories.
-2.  Review all current stories for Free vs. Potential importance.
-3.  Reach out to other mod creators for incorporation purposes.
-4.  Consider elements of expansions/DLCs to incorporate.
+1.  Compile a list of tech in the game.
+2.  Review/Edit all current stories, taking note of tech already covered by the newspaper.
+3.  Write new stories regarding tech as yet untouched.
 
 
 # For Features:
 
-1.  Implement new stories when edited.
+1.  Implement new stories as necessary.
 2.  Respond to any issues experienced.
 3.  Respond to any difficulties experienced with other mod creators for incorporation purposes.
-4.  Continue to enhance usability of the mod.
-5.  Update filenames to mimic the old folder categorization.
+4.  Add more images for relevant stories.
+5.  Take note of changes with each new update and keep mod functioning as intended.
