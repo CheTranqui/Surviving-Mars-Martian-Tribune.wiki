@@ -1,4 +1,4 @@
-Below will be a list of all tech available to research in the game.  Codes after the research (" - P") indicate it's current state:  I = In Mod, C = Complete Coverage, P = Partial Coverage, no indicators mean no stories written.
+Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research) available to research in the game.  Codes after the research (" - P") indicate it's current state:  I = In Mod, C = Complete Coverage, P = Partial Coverage, no indicators mean no stories written.
 
 ***
 **BIOTECH:**
