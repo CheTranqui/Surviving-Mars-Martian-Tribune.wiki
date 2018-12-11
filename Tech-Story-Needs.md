@@ -1,17 +1,9 @@
-Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research) available to research in the game.  Codes after the research (" - P") indicate it's current state:  I = In Mod, C = Complete Coverage, P = Partial Coverage, no indicators mean no stories written.
+Below is a list of all tech for which no stories are currently written.
 
 ***
 **BIOTECH:**
-* Hygroscopic Vaporators
-* Soil Adaptation
 * Low-G Fungi
-* Magnetic Filtering
-* Water Reclamation
 * Utility Crops
-* Martianborn Adaptability
-* Biome Engineering
-* Dome Bioscaping
-* Microgravity Medicine
 * Gene Adaptation
 * Creative Biorobotics
 * Farm Automation
@@ -24,19 +16,15 @@ Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research)
 * Localized Terraforming
 
 **Engineering**
-* Fuel Compression
-* Decommission Protocol
-* Low-G Hydrosynthesis
 * Advanced Martian Engines
 * Low-G High Rise
-* Compact Passenger Module
 * Storage Compression
 * Low-G Engineering
 * Sustainable Architecture
 * Smart Home
 * Micro Manufacturing
 * Mega Storage
-* Arcology
+* Arcology  -  story exists if building is constructed, but not when research completes
 * Mars Nouveau
 * Resilient Architecture
 * Advanced Passenger Module
@@ -70,14 +58,11 @@ Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research)
 **Physics**
 * Extractor Amplification
 * Autonomous Sensors
-* Subsurface Heating
 * Low-G Turbines
-* Adapted Probes
 * Stirling Generator
 * Atomic Accumulator
 * Dust Repulsion
 * Factory Amplification
-* Deep Scanning
 * Nuclear Fusion
 * Creative Realities
 * Deep Water Extraction
@@ -90,23 +75,20 @@ Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research)
 * Interplanetary Astronomy
 
 **Social**
-* Live From Mars
-* Productivity Training
-* Earth-Mars Initiative
 * Systematic Training
 * Mars Crowdfunding
 * Martian Education
-* Martian Patents
+* Martian Patents  -  no story, but caution: repeatable research could trigger the story multiple times
 * Supportive Community
 * Emergency Training
 * General Training
-* Martian Institute of Science
+* Martian Institute of Science  -  there is a story about Martian University after it is built
 * Behavioral Shaping
 * Martian Festivals
 * Martianborn Strength
 * Martianborn Resilience
 * Home Collective
-* Martian Copyrights
+* Martian Copyrights - repeatable tech
 * Creative Disposition
 * Behavioral Melding
 * Dream Reality
@@ -115,7 +97,7 @@ Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research)
 * Construction Nanites
 * Hull Polarization
 * Project Phoenix
-* Soylent Green
+
 * Neural Empathy
 * Rapid Sleep
 * The Positronic Brain
@@ -139,7 +121,7 @@ Below will be [a list of all tech](https://survivingmars.gamepedia.com/Research)
 * Artificial Muscles
 * Inspiring Architecture
 * Giant Crops
-* Neo-Concrete
+* Neo-Concrete  -  several stories about regular concrete, but none about this tech
 * Advanced Drone Drive
 * Dry Farming
 * Martian Steel
